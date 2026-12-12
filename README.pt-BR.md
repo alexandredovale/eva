@@ -307,6 +307,20 @@ O esquema público e todas as migrations versionadas permanecem incluídos para 
 
 Leia [`CONTRIBUTING.md`](CONTRIBUTING.md) antes de abrir uma contribuição. Relate vulnerabilidades de forma privada conforme [`SECURITY.md`](SECURITY.md). A participação da comunidade segue [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
 
+## Projetos relacionados
+
+### EVA Foton — Evidência Algorítmica aplicada a imagens
+
+O [EVA Foton](https://github.com/alexandredovale/eva-foton) é um projeto independente que explora a aplicação de princípios de evidência algorítmica ao processamento e à análise de imagens.
+
+Enquanto o EVA trabalha com evidências documentais e recuperação cognitiva baseada em conteúdo textual, o EVA Foton aplica uma abordagem equivalente ao domínio visual, preservando as imagens originais como fontes primárias de evidência e mantendo a rastreabilidade das informações produzidas durante o processamento.
+
+Os dois projetos compartilham uma premissa metodológica: **a informação produzida por sistemas de inteligência artificial deve permanecer vinculada a evidências identificáveis, verificáveis e rastreáveis.**
+
+O EVA e o EVA Foton possuem arquiteturas, finalidades e ciclos de processamento próprios. O segundo representa uma aplicação independente dessa abordagem em outro domínio de dados.
+
+[Repositório EVA Foton](https://github.com/alexandredovale/eva-foton) · [DOI: 10.5281/zenodo.25129444](https://doi.org/10.5281/zenodo.25129444)
+
 ## Licença
 
 Copyright 2026 EVA Project contributors.
