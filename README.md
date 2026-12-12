@@ -306,6 +306,20 @@ The public schema and all versioned migrations remain included for empty install
 
 Read [`CONTRIBUTING.md`](CONTRIBUTING.md) before contributing. Report vulnerabilities privately according to [`SECURITY.md`](SECURITY.md). Community participation follows [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
 
+## Related Projects
+
+### EVA Foton — Algorithmic Evidence Applied to Images
+
+[EVA Foton](https://github.com/alexandredovale/eva-foton) is an independent project exploring the application of algorithmic evidence principles to image processing and analysis.
+
+While EVA focuses on documentary evidence and cognitive retrieval based on textual content, EVA Foton applies a similar approach to the visual domain, preserving original images as primary sources of evidence and maintaining the traceability of information produced throughout the processing workflow.
+
+Both projects share a methodological premise: **information produced by artificial intelligence systems should remain linked to identifiable, verifiable, and traceable evidence.**
+
+EVA and EVA Foton have their own architectures, purposes, and processing workflows. The latter represents an independent application of this approach to a different data domain.
+
+[EVA Foton Repository](https://github.com/alexandredovale/eva-foton) · [DOI: 10.5281/zenodo.25129444](https://doi.org/10.5281/zenodo.25129444)
+
 ## License
 
 Copyright 2026 EVA Project contributors.
